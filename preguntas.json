@@ -1,0 +1,1622 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Cuál es la función principal de un compilador?",
+    "opcion_a": "Ejecutar programas directamente",
+    "opcion_b": "Traducir un programa escrito en un lenguaje de alto nivel a lenguaje máquina",
+    "opcion_c": "Convertir un programa objeto en código fuente",
+    "opcion_d": "Crear bases de datos",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Qué práctica mejora la legibilidad del código fuente?",
+    "opcion_a": "Eliminar comentarios",
+    "opcion_b": "Usar nombres significativos para variables y métodos",
+    "opcion_c": "Utilizar únicamente variables globales",
+    "opcion_d": "Evitar la indentación",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Cuándo se dice que un método está sobrecargado?",
+    "opcion_a": "Cuando tiene el mismo nombre y diferente lista de parámetros",
+    "opcion_b": "Cuando tiene diferente nombre y mismos parámetros",
+    "opcion_c": "Cuando tiene el mismo nombre y el mismo tipo de retorno",
+    "opcion_d": "Cuando pertenece a clases diferentes",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Qué representa la herencia en la programación orientada a objetos?",
+    "opcion_a": "Un algoritmo de búsqueda",
+    "opcion_b": " Un tipo de dato",
+    "opcion_c": "Una relación entre clases que permite reutilizar código ",
+    "opcion_d": "Una estructura de repetición ",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Qué es un constructor?",
+    "opcion_a": "Un método que elimina objetos",
+    "opcion_b": "Un método que se ejecuta automáticamente al crear una instancia",
+    "opcion_c": "Un atributo privado",
+    "opcion_d": "Una variable global",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Cuál es una característica de un arreglo unidimensional?",
+    "opcion_a": "Puede almacenar diferentes tipos de datos simultáneamente",
+    "opcion_b": "Tiene un tamaño fijo durante su creación",
+    "opcion_c": "Sus elementos están dispersos en memoria",
+    "opcion_d": "No requiere índice",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Para qué sirve declarar tipos de datos?",
+    "opcion_a": "Para mejorar únicamente el diseño gráfico",
+    "opcion_b": "Para definir cómo se almacenan y operan los datos",
+    "opcion_c": "Para crear tablas en bases de datos",
+    "opcion_d": "Para eliminar errores de sintaxis automáticamente",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Cuál es el objetivo principal del encapsulamiento?",
+    "opcion_a": "Ocultar la implementación interna de una clase",
+    "opcion_b": "Crear múltiples clases",
+    "opcion_c": "Aumentar la velocidad del procesador",
+    "opcion_d": "Diseñar interfaces gráficas",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Cuál de los siguientes operadores es relacional?",
+    "opcion_a": "&&",
+    "opcion_b": "||",
+    "opcion_c": ">=",
+    "opcion_d": "%",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Qué es una variable?",
+    "opcion_a": "Un método",
+    "opcion_b": "Una posición de memoria identificada por un nombre",
+    "opcion_c": "Un ciclo repetitivo",
+    "opcion_d": "Un compilador",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Qué función cumple el Front-end?",
+    "opcion_a": "Administrar servidores",
+    "opcion_b": "Diseñar y desarrollar la interfaz con la que interactúa el usuario",
+    "opcion_c": "Crear bases de datos",
+    "opcion_d": "Configurar routers",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 12,
+    "pregunta": "Las variables locales se caracterizan por:",
+    "opcion_a": "Ser visibles desde cualquier clase",
+    "opcion_b": "Declararse dentro de un método o función",
+    "opcion_c": "Permanecer durante toda la ejecución del programa",
+    "opcion_d": "Almacenarse en disco",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 13,
+    "pregunta": "¿Cuál de los siguientes componentes forma parte de la arquitectura de Android?",
+    "opcion_a": "Android Runtime",
+    "opcion_b": "BIOS",
+    "opcion_c": "Visual Studio",
+    "opcion_d": "Docker Engine",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Qué tipo de dato representa un valor verdadero o falso?",
+    "opcion_a": "Integer",
+    "opcion_b": "String",
+    "opcion_c": "Boolean",
+    "opcion_d": "Float",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 15,
+    "pregunta": "¿Qué permite identificar el atributo id en un Layout de Android?",
+    "opcion_a": "El sistema operativo",
+    "opcion_b": "Un componente de la interfaz gráfica",
+    "opcion_c": "La memoria RAM",
+    "opcion_d": "El compilador",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 16,
+    "pregunta": "¿Qué es un Web Service?",
+    "opcion_a": "Un lenguaje de programación",
+    "opcion_b": "Un conjunto de protocolos para intercambiar información entre aplicaciones",
+    "opcion_c": "Un editor de código",
+    "opcion_d": "Un sistema operativo",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 17,
+    "pregunta": "¿Qué biblioteca de Android facilita el consumo de servicios web?",
+    "opcion_a": "Intent",
+    "opcion_b": "Bundle",
+    "opcion_c": "Volley",
+    "opcion_d": "SQLite",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 18,
+    "pregunta": "¿Cuál es una forma común de acceder a datos desde una aplicación móvil?",
+    "opcion_a": "API REST",
+    "opcion_b": "BIOS",
+    "opcion_c": "Firmware",
+    "opcion_d": "Kernel",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 19,
+    "pregunta": "¿Qué componente de Android permite enviar información entre Activities?",
+    "opcion_a": "RecyclerView",
+    "opcion_b": "Intent con Extras",
+    "opcion_c": "ConstraintLayout",
+    "opcion_d": "Spinner",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 20,
+    "pregunta": "¿Qué componente permite navegar de una Activity a otra?",
+    "opcion_a": "SQLite",
+    "opcion_b": "Intent",
+    "opcion_c": "Canvas",
+    "opcion_d": "SharedPreferences",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 21,
+    "pregunta": "¿Cuál es el propósito principal de un Layout en Android?",
+    "opcion_a": "Administrar la memoria del dispositivo",
+    "opcion_b": "Definir la disposición de los elementos de la interfaz gráfica",
+    "opcion_c": "Crear bases de datos SQLite",
+    "opcion_d": "Gestionar permisos de usuario ",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 22,
+    "pregunta": "¿Qué componente de Android muestra una lista desplazable de elementos?",
+    "opcion_a": "Button",
+    "opcion_b": "TextView",
+    "opcion_c": "ListView",
+    "opcion_d": "ImageButton",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 23,
+    "pregunta": "¿Qué archivo contiene el código Java o Kotlin de una actividad?",
+    "opcion_a": "AndroidManifest.xml",
+    "opcion_b": "MainActivity",
+    "opcion_c": "colors.xml",
+    "opcion_d": "strings.xml",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 24,
+    "pregunta": "¿Qué método del ciclo de vida de una Activity se ejecuta cuando la aplicación vuelve al primer plano?",
+    "opcion_a": "onStop()",
+    "opcion_b": "onDestroy()",
+    "opcion_c": "onResume()",
+    "opcion_d": "onPause()",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 25,
+    "pregunta": "¿Qué método del ciclo de vida se ejecuta cuando la actividad deja de ser visible?",
+    "opcion_a": "onCreate()",
+    "opcion_b": "onResume()",
+    "opcion_c": "onStop()",
+    "opcion_d": "onRestart()",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 26,
+    "pregunta": "¿Cuál de los siguientes métodos pertenece al ciclo de vida de una Activity?",
+    "opcion_a": "onCreate()",
+    "opcion_b": "onCompile()",
+    "opcion_c": "onExecute()",
+    "opcion_d": "onRun()",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 27,
+    "pregunta": "¿Cómo se identifica un ID en CSS?",
+    "opcion_a": "Con un punto (.)",
+    "opcion_b": "Con un numeral (#)",
+    "opcion_c": "Con un asterisco (*)",
+    "opcion_d": "Con dos puntos (:)",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 28,
+    "pregunta": "¿Cuál de las siguientes etiquetas pertenece a HTML5?",
+    "opcion_a": "footer",
+    "opcion_b": "include",
+    "opcion_c": "servlet",
+    "opcion_d": "php",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 29,
+    "pregunta": "¿Cuál de las siguientes tecnologías es una biblioteca de JavaScript?",
+    "opcion_a": "HTML5",
+    "opcion_b": "CSS3",
+    "opcion_c": "jQuery",
+    "opcion_d": "XML",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 30,
+    "pregunta": "¿Qué significa DOM en desarrollo web?",
+    "opcion_a": "Data Object Model",
+    "opcion_b": "Document Object Model",
+    "opcion_c": "Digital Object Manager",
+    "opcion_d": "Document Orientation Method",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 31,
+    "pregunta": "¿Qué representa el BOM en JavaScript?",
+    "opcion_a": "Browser Object Model",
+    "opcion_b": "Binary Object Manager",
+    "opcion_c": "Basic Object Module",
+    "opcion_d": "Browser Orientation Method",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 32,
+    "pregunta": "¿Qué significa la sigla BCI?",
+    "opcion_a": "Base de Comunicación Informática",
+    "opcion_b": "Brain Computer Interface",
+    "opcion_c": "Binary Code Interpreter",
+    "opcion_d": "Browser Communication Interface",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 33,
+    "pregunta": "¿Qué significa UI?",
+    "opcion_a": "User Interface",
+    "opcion_b": "Universal Internet",
+    "opcion_c": "User Internet",
+    "opcion_d": "Unified Integration",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 34,
+    "pregunta": "¿Cuál de los siguientes asistentes virtuales utiliza comandos de voz?",
+    "opcion_a": "Siri",
+    "opcion_b": "Cortana",
+    "opcion_c": "Google Assistant",
+    "opcion_d": "Todas las anteriores",
+    "respuesta_correcta": "D"
+  },
+  {
+    "id": 35,
+    "pregunta": "¿Cuál es el objetivo principal de una buena interfaz de usuario?",
+    "opcion_a": "Aumentar el consumo de memoria",
+    "opcion_b": "Facilitar la interacción entre el usuario y el sistema",
+    "opcion_c": "Reducir la velocidad del programa",
+    "opcion_d": "Eliminar bases de datos ",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 36,
+    "pregunta": "¿Qué tipo de interfaz utiliza ondas cerebrales para controlar dispositivos?",
+    "opcion_a": "CLI",
+    "opcion_b": "GUI",
+    "opcion_c": "BCI",
+    "opcion_d": "API",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 37,
+    "pregunta": "¿Quién decide si un prototipo desarrollado debe evolucionar hasta convertirse en el producto final?",
+    "opcion_a": "El compilador",
+    "opcion_b": "El cliente",
+    "opcion_c": "El sistema operativo",
+    "opcion_d": "La base de datos",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 39,
+    "pregunta": "¿Cuál de las siguientes metodologías es considerada ágil?",
+    "opcion_a": "SCRUM",
+    "opcion_b": "XP",
+    "opcion_c": "Kanban",
+    "opcion_d": "Todas las anteriores ",
+    "respuesta_correcta": "D"
+  },
+  {
+    "id": 40,
+    "pregunta": "¿Qué modelo de desarrollo de software fue propuesto originalmente por Royce en 1970?",
+    "opcion_a": "Espiral",
+    "opcion_b": "Incremental",
+    "opcion_c": "Cascada",
+    "opcion_d": "Ágil",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 41,
+    "pregunta": "¿Qué modelo de desarrollo combina la construcción de prototipos con un enfoque iterativo para reducir riesgos?",
+    "opcion_a": "Cascada",
+    "opcion_b": "Espiral",
+    "opcion_c": "V",
+    "opcion_d": "RAD",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 42,
+    "pregunta": "¿Qué modelo de desarrollo construye el sistema mediante incrementos funcionales?",
+    "opcion_a": "Cascada",
+    "opcion_b": "Espiral",
+    "opcion_c": "Incremental",
+    "opcion_d": "Prototipos",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 43,
+    "pregunta": "¿Para qué se utiliza la escala de Likert?",
+    "opcion_a": "Medir el rendimiento del procesador",
+    "opcion_b": "Medir el nivel de acuerdo o desacuerdo de un encuestado",
+    "opcion_c": "Crear bases de datos",
+    "opcion_d": "Calcular algoritmos",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 44,
+    "pregunta": "¿Cuál es una ventaja del uso de prototipos en el desarrollo de software?",
+    "opcion_a": "Elimina completamente las pruebas",
+    "opcion_b": "Permite al cliente validar requisitos antes del desarrollo final",
+    "opcion_c": "Reduce el uso de memoria RAM",
+    "opcion_d": "Sustituye la documentación técnica",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 45,
+    "pregunta": "¿Quién definió la ingeniería de software como una disciplina que comprende todos los aspectos de la producción del software?",
+    "opcion_a": "Pressman",
+    "opcion_b": "Sommerville",
+    "opcion_c": "Boehm",
+    "opcion_d": "Brooks",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 46,
+    "pregunta": "¿Qué organización define la ingeniería de software como la aplicación de un enfoque sistemático disciplinado y cuantificable?",
+    "opcion_a": "Oracle",
+    "opcion_b": "IEEE",
+    "opcion_c": "ISO 9001",
+    "opcion_d": "Microsoft",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 47,
+    "pregunta": "¿Qué representa la mediana en un conjunto de datos?",
+    "opcion_a": "El promedio",
+    "opcion_b": "El valor máximo",
+    "opcion_c": "El punto central de los datos ordenados",
+    "opcion_d": "La suma de los datos",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 48,
+    "pregunta": "¿Qué gráfico es el más adecuado para representar una variable continua?",
+    "opcion_a": "Barras",
+    "opcion_b": "Pastel",
+    "opcion_c": "Histograma",
+    "opcion_d": "Radar",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 49,
+    "pregunta": "¿Cuál de las siguientes es una medida de tendencia central?",
+    "opcion_a": "Desviación estándar",
+    "opcion_b": "Varianza",
+    "opcion_c": "Media",
+    "opcion_d": "Rango",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 50,
+    "pregunta": "¿Qué representa la desviación estándar?",
+    "opcion_a": "La suma de los datos",
+    "opcion_b": "La dispersión de los datos respecto a la media",
+    "opcion_c": "El valor máximo",
+    "opcion_d": "La frecuencia absoluta",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 51,
+    "pregunta": "¿Qué indica un coeficiente de correlación cercano a -1?",
+    "opcion_a": "Correlación positiva fuerte",
+    "opcion_b": "Sin relación",
+    "opcion_c": "Correlación negativa fuerte",
+    "opcion_d": "Variables independientes",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 52,
+    "pregunta": "¿Qué es un intervalo de confianza?",
+    "opcion_a": "El valor máximo de un conjunto de datos",
+    "opcion_b": "Un rango donde probablemente se encuentra el parámetro poblacional",
+    "opcion_c": "Una prueba estadística",
+    "opcion_d": "Un valor fijo",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 53,
+    "pregunta": "Para estimar parámetros estadísticos se requiere conocer",
+    "opcion_a": "El promedio únicamente",
+    "opcion_b": "El coeficiente Z crítico",
+    "opcion_c": "La mediana",
+    "opcion_d": "El rango",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 54,
+    "pregunta": "¿Cuál es una característica principal del Big Data?",
+    "opcion_a": "Manejo de pequeños volúmenes de datos",
+    "opcion_b": "Procesamiento de grandes volúmenes de información",
+    "opcion_c": "Uso exclusivo de bases de datos relacionales",
+    "opcion_d": "Almacenamiento únicamente local",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 55,
+    "pregunta": "¿Qué API gráfica utiliza Android para gráficos 3D?",
+    "opcion_a": "DirectX",
+    "opcion_b": "OpenGL ES",
+    "opcion_c": "Vulkan SDK únicamente",
+    "opcion_d": "JavaFX",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 56,
+    "pregunta": "¿Qué método pertenece a la clase Canvas en Android?",
+    "opcion_a": "clipRect()",
+    "opcion_b": "executeCanvas()",
+    "opcion_c": "drawScreen()",
+    "opcion_d": "renderView()",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 57,
+    "pregunta": "¿Por qué se recomienda definir colores en colors.xml?",
+    "opcion_a": "Para aumentar el rendimiento del procesador",
+    "opcion_b": "Para separar el diseño del código y reutilizar recursos",
+    "opcion_c": "Para reducir el tamaño de la APK",
+    "opcion_d": "Para evitar usar XML",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 58,
+    "pregunta": "¿Qué ocurre si existen dos imágenes con el mismo nombre y diferente extensión dentro de drawable?",
+    "opcion_a": "Android crea dos identificadores distintos",
+    "opcion_b": "Android genera un conflicto de recursos",
+    "opcion_c": "Android selecciona automáticamente la imagen PNG",
+    "opcion_d": "No sucede nada",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 59,
+    "pregunta": "¿Cuál es la ruta por defecto donde Android almacena archivos internos de una aplicación?",
+    "opcion_a": "/storage/emulated/0",
+    "opcion_b": "/Android/data/",
+    "opcion_c": "/data/data/<paquete>/files",
+    "opcion_d": "/sdcard/files",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 60,
+    "pregunta": "¿Qué método permite acceder a la memoria externa del dispositivo Android?",
+    "opcion_a": "openFileInput()",
+    "opcion_b": "getFilesDir()",
+    "opcion_c": "getExternalStorageDirectory()",
+    "opcion_d": "getInternalStorage()",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 61,
+    "pregunta": "¿Qué método permite almacenar archivos que se eliminan automáticamente al desinstalar la aplicación??",
+    "opcion_a": "getFilesDir()",
+    "opcion_b": "getCacheDir()",
+    "opcion_c": "getExternalFilesDir()",
+    "opcion_d": "openFileOutput()",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 62,
+    "pregunta": "¿Qué plataforma móvil soporta varias familias de procesadores además de ARM?",
+    "opcion_a": "iOS",
+    "opcion_b": "Android",
+    "opcion_c": "Windows Phone",
+    "opcion_d": "BlackBerry",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 63,
+    "pregunta": "¿Cuáles de las siguientes plataformas son consideradas de software libre?",
+    "opcion_a": "Android y Symbian",
+    "opcion_b": "Android e iOS",
+    "opcion_c": "Windows Phone y BlackBerry",
+    "opcion_d": "iOS y Symbian",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 64,
+    "pregunta": "¿Qué plataforma móvil no permite la ejecución de código nativo del procesador?",
+    "opcion_a": "Android",
+    "opcion_b": "iOS",
+    "opcion_c": "Symbian",
+    "opcion_d": "BlackBerry",
+    "respuesta_correcta": "D"
+  },
+  {
+    "id": 65,
+    "pregunta": "¿Qué formato de representación es ampliamente utilizado en Android para describir interfaces?",
+    "opcion_a": "JSON",
+    "opcion_b": "XML",
+    "opcion_c": "YAML",
+    "opcion_d": "CSV",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 66,
+    "pregunta": "¿En qué carpetas se almacenan normalmente los recursos de una aplicación Android?",
+    "opcion_a": "src y gen",
+    "opcion_b": "res y assets",
+    "opcion_c": "bin y obj",
+    "opcion_d": "layout y java",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 68,
+    "pregunta": "¿En qué carpeta se almacenan los archivos XML de configuración que no corresponden a interfaces?",
+    "opcion_a": "res/raw",
+    "opcion_b": "res/xml",
+    "opcion_c": "assets",
+    "opcion_d": "src",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 69,
+    "pregunta": "¿Cuál es una ventaja de almacenar recursos en la carpeta res?",
+    "opcion_a": "Se accede mediante la clase R",
+    "opcion_b": "Se almacenan en memoria RAM",
+    "opcion_c": "No requieren compilación",
+    "opcion_d": "Se convierten automáticamente en Java",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 70,
+    "pregunta": "¿Qué componente de un Intent se utiliza para enviar información entre Activities?",
+    "opcion_a": "Action",
+    "opcion_b": "Category",
+    "opcion_c": "Extras",
+    "opcion_d": "Component",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 71,
+    "pregunta": "¿Qué método de SQLite se ejecuta cuando la base de datos necesita actualizar su versión?",
+    "opcion_a": "onCreate()",
+    "opcion_b": "onUpgrade()",
+    "opcion_c": "update()",
+    "opcion_d": "alterTable()",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 72,
+    "pregunta": "¿Qué sentencia SQL permite modificar registros existentes?",
+    "opcion_a": "INSERT",
+    "opcion_b": "UPDATE",
+    "opcion_c": "SELECT",
+    "opcion_d": "CREATE",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 73,
+    "pregunta": "¿Qué tipo de clave identifica de manera única cada registro de una tabla?",
+    "opcion_a": "Foreign Key",
+    "opcion_b": "Candidate Key",
+    "opcion_c": "Primary Key",
+    "opcion_d": "Composite Key",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 74,
+    "pregunta": "¿Qué representa una Foreign Key?",
+    "opcion_a": "Una clave duplicada",
+    "opcion_b": "Una clave que relaciona tablas",
+    "opcion_c": "Una clave temporal",
+    "opcion_d": "Una clave cifrada",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 75,
+    "pregunta": "¿Qué instrucción SQL elimina completamente una tabla?",
+    "opcion_a": "DELETE TABLE",
+    "opcion_b": "REMOVE TABLE",
+    "opcion_c": "DROP TABLE",
+    "opcion_d": "ERASE TABLE",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 76,
+    "pregunta": "¿Qué sentencia permite agregar una nueva columna a una tabla existente?",
+    "opcion_a": "MODIFY TABLE",
+    "opcion_b": "ALTER TABLE",
+    "opcion_c": "UPDATE TABLE",
+    "opcion_d": "INSERT COLUMN",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 77,
+    "pregunta": "¿Qué instrucción SQL crea una nueva tabla únicamente si no existe?",
+    "opcion_a": "CREATE NEW TABLE",
+    "opcion_b": "CREATE TABLE IF NOT EXISTS",
+    "opcion_c": "NEW TABLE",
+    "opcion_d": "ADD TABLE",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 78,
+    "pregunta": "¿Cuál es la función principal de la sentencia INSERT?",
+    "opcion_a": "Modificar registros",
+    "opcion_b": "Agregar nuevos registros",
+    "opcion_c": "Eliminar registros",
+    "opcion_d": "Crear índices",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 79,
+    "pregunta": "¿Qué cláusula SQL permite filtrar registros?",
+    "opcion_a": "ORDER BY",
+    "opcion_b": "GROUP BY",
+    "opcion_c": "WHERE",
+    "opcion_d": "HAVING",
+    "respuesta_correcta": "c"
+  },
+  {
+    "id": 80,
+    "pregunta": "¿Qué modelo representa gráficamente las relaciones entre tablas de una base de datos?",
+    "opcion_a": "Modelo Relacional",
+    "opcion_b": "Modelo de Objetos",
+    "opcion_c": "Modelo UML",
+    "opcion_d": "Modelo Cliente-Servidor",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 81,
+    "pregunta": "¿Cuáles son los tres niveles principales del diseño de una base de datos?",
+    "opcion_a": "Conceptual, Lógico y Físico",
+    "opcion_b": "Relacional, UML y SQL",
+    "opcion_c": "Cliente, Servidor y Red",
+    "opcion_d": "XML, JSON y CSV",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 82,
+    "pregunta": "¿Qué se entiende por integridad de una base de datos?",
+    "opcion_a": "Que únicamente existan datos numéricos",
+    "opcion_b": "Que la información almacenada sea consistente y libre de errores",
+    "opcion_c": "Que todas las tablas tengan el mismo número de columnas",
+    "opcion_d": "Que existan únicamente claves primarias",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 83,
+    "pregunta": "¿Qué característica distingue a una clave primaria?",
+    "opcion_a": "Puede contener valores nulos",
+    "opcion_b": "Identifica de manera única cada registro",
+    "opcion_c": "Puede repetirse varias veces",
+    "opcion_d": "Solo se utiliza para ordenar datos",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 84,
+    "pregunta": "¿Cuál es la función principal de una clave foránea?",
+    "opcion_a": "Eliminar registros duplicados",
+    "opcion_b": "Relacionar dos tablas",
+    "opcion_c": "Crear índices",
+    "opcion_d": "Cifrar la información",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 85,
+    "pregunta": "¿Cuál es la cardinalidad de la relación Cliente Pedido?",
+    "opcion_a": "1 a 1",
+    "opcion_b": "N a N ",
+    "opcion_c": "1 a N",
+    "opcion_d": "N a 1 ",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 86,
+    "pregunta": "¿Qué sentencia SQL permite consultar información almacenada?",
+    "opcion_a": "SELECT",
+    "opcion_b": "INSERT",
+    "opcion_c": "UPDATE",
+    "opcion_d": "DELETE",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 87,
+    "pregunta": "¿Qué sentencia SQL elimina registros de una tabla?",
+    "opcion_a": "REMOVE",
+    "opcion_b": "DROP",
+    "opcion_c": "DELETE",
+    "opcion_d": "ERASE",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 88,
+    "pregunta": "¿Qué sentencia SQL modifica registros existentes?",
+    "opcion_a": "ALTER",
+    "opcion_b": "UPDATE",
+    "opcion_c": "CHANGE",
+    "opcion_d": "MODIFY",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 89,
+    "pregunta": "¿Qué cláusula permite ordenar los resultados de una consulta?",
+    "opcion_a": "GROUP BY",
+    "opcion_b": "ORDER BY",
+    "opcion_c": "SORT BY",
+    "opcion_d": "HAVING",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 90,
+    "pregunta": "¿Qué cláusula agrupa registros con valores similares?",
+    "opcion_a": "GROUP BY",
+    "opcion_b": "ORDER BY",
+    "opcion_c": "DISTINCT",
+    "opcion_d": "WHERE",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 91,
+    "pregunta": "¿Cuál es la función de COUNT() en SQL?",
+    "opcion_a": "Sumar valores",
+    "opcion_b": "Contar registros",
+    "opcion_c": "Obtener el promedio",
+    "opcion_d": "Obtener el valor máximo",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 92,
+    "pregunta": "¿Qué función devuelve el promedio de un conjunto de valores?",
+    "opcion_a": "SUM()",
+    "opcion_b": "AVG()",
+    "opcion_c": "COUNT()",
+    "opcion_d": "OMAX()",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 93,
+    "pregunta": "¿Cuál es el propósito de MIN()?",
+    "opcion_a": "Obtener el menor valor",
+    "opcion_b": "Obtener el promedio",
+    "opcion_c": "Contar registros",
+    "opcion_d": "Eliminar valores repetidos",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 94,
+    "pregunta": "¿Cuál es la función de MAX()?",
+    "opcion_a": "Contar registros",
+    "opcion_b": "Obtener el valor más grande",
+    "opcion_c": "Calcular el promedio",
+    "opcion_d": "Crear índices",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 95,
+    "pregunta": "¿¿Qué operador se utiliza para buscar coincidencias parciales en SQL?",
+    "opcion_a": "MATCH ",
+    "opcion_b": "FIND ",
+    "opcion_c": "LIKE ",
+    "opcion_d": "SEARCH ",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 96,
+    "pregunta": "¿Qué símbolo representa cualquier cantidad de caracteres en LIKE?",
+    "opcion_a": "*",
+    "opcion_b": "%",
+    "opcion_c": "#",
+    "opcion_d": "&",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 97,
+    "pregunta": "¿Qué cláusula elimina registros duplicados en una consulta?",
+    "opcion_a": "UNIQUE",
+    "opcion_b": "DISTINCT",
+    "opcion_c": "DIFFERENT",
+    "opcion_d": "FILTER",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 98,
+    "pregunta": "¿Qué significa SGBD?",
+    "opcion_a": "Sistema General de Bases de Datos",
+    "opcion_b": "Sistema Gestor de Bases de Datos",
+    "opcion_c": "Software General de Base de Datos",
+    "opcion_d": "Sistema Global de Datos",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 99,
+    "pregunta": "¿Cuál es la función principal de un SGBD?",
+    "opcion_a": "Diseñar interfaces gráficas",
+    "opcion_b": "Administrar bases de datos",
+    "opcion_c": "Compilar programas",
+    "opcion_d": "Crear sistemas operativos",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 100,
+    "pregunta": "¿Qué es una base de datos?",
+    "opcion_a": "Un sistema operativo",
+    "opcion_b": "Una colección organizada de datos relacionados",
+    "opcion_c": "Un compilador",
+    "opcion_d": "Un lenguaje de programación",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 101,
+    "pregunta": "¿Cuál es el propósito principal de una base de datos relacional?",
+    "opcion_a": "Almacenar imágenes",
+    "opcion_b": "Almacenar datos estructurados relacionados entre sí",
+    "opcion_c": "Ejecutar programas",
+    "opcion_d": "Diseñar aplicaciones móviles",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 102,
+    "pregunta": "¿Cuál de los siguientes gestores de bases de datos es relacional?",
+    "opcion_a": "MySQL",
+    "opcion_b": "Photoshop",
+    "opcion_c": "Android Studio",
+    "opcion_d": "Visual Studio Code ",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 103,
+    "pregunta": "¿Cuál es el objetivo principal del principio SOLID conocido como Responsabilidad Única (SRP)?",
+    "opcion_a": "Que una clase tenga un solo método",
+    "opcion_b": "Que una clase tenga una única responsabilidad o motivo para cambiar",
+    "opcion_c": "Que una aplicación tenga una sola interfaz",
+    "opcion_d": "Que una base de datos tenga una sola tabla",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 104,
+    "pregunta": "¿Cuál de los siguientes principios SOLID permite extender una clase sin modificar su código fuente?",
+    "opcion_a": "Single Responsibility Principle",
+    "opcion_b": "Open/Closed Principle",
+    "opcion_c": "Interface Segregation Principle",
+    "opcion_d": "Dependency Inversion Principle",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 105,
+    "pregunta": "¿Qué patrón de diseño garantiza que exista una única instancia de una clase?",
+    "opcion_a": "Factory",
+    "opcion_b": "Singleton",
+    "opcion_c": "Observer",
+    "opcion_d": "Adapter",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 106,
+    "pregunta": "¿Qué patrón de diseño crea objetos sin especificar la clase exacta?",
+    "opcion_a": "Factory Method",
+    "opcion_b": "Singleton",
+    "opcion_c": "Decorator",
+    "opcion_d": "Proxy",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 107,
+    "pregunta": "¿Qué estructura de datos sigue el principio LIFO?",
+    "opcion_a": "Cola",
+    "opcion_b": "Lista doble",
+    "opcion_c": "Pila",
+    "opcion_d": "Árbol",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 108,
+    "pregunta": "¿Qué estructura de datos sigue el principio FIFO?",
+    "opcion_a": "Pila",
+    "opcion_b": "Cola",
+    "opcion_c": "Árbol",
+    "opcion_d": "Grafo",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 109,
+    "pregunta": "¿Cuál es la complejidad temporal promedio de una búsqueda binaria?",
+    "opcion_a": "O(n²)",
+    "opcion_b": " O(n)",
+    "opcion_c": "O(log n)",
+    "opcion_d": "O(1)",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 110,
+    "pregunta": "¿Qué algoritmo de ordenamiento tiene una complejidad promedio de O(n log n)?",
+    "opcion_a": "Bubble Sort",
+    "opcion_b": "Selection Sort",
+    "opcion_c": "Merge Sort",
+    "opcion_d": "Insertion Sort",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 111,
+    "pregunta": "¿Cuál es la finalidad de la recursividad?",
+    "opcion_a": "Eliminar variables",
+    "opcion_b": "Resolver un problema mediante llamadas a sí mismo",
+    "opcion_c": "Crear interfaces gráficas",
+    "opcion_d": "Optimizar memoria RAM",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 112,
+    "pregunta": "¿Qué estructura permite ejecutar un bloque de código mientras una condición sea verdadera?",
+    "opcion_a": "switch",
+    "opcion_b": "while",
+    "opcion_c": "if",
+    "opcion_d": "break",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 113,
+    "pregunta": "¿Cuál es la principal ventaja del polimorfismo?",
+    "opcion_a": "Eliminar clases",
+    "opcion_b": "Permitir diferentes implementaciones para un mismo método",
+    "opcion_c": "Reducir el número de variables",
+    "opcion_d": "Evitar la herencia",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 114,
+    "pregunta": "¿Qué palabra clave se utiliza para heredar una clase en Java?",
+    "opcion_a": "inherit",
+    "opcion_b": "extends",
+    "opcion_c": "implements",
+    "opcion_d": "override",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 115,
+    "pregunta": "¿Cuál es el propósito de una interfaz en Java?",
+    "opcion_a": "Almacenar datos",
+    "opcion_b": "Definir contratos que deben implementar las clases",
+    "opcion_c": "Crear bases de datos",
+    "opcion_d": "Gestionar memoria",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 116,
+    "pregunta": "¿Qué colección permite almacenar elementos sin duplicados?",
+    "opcion_a": "ArrayList",
+    "opcion_b": "LinkedList",
+    "opcion_c": "HashSet",
+    "opcion_d": "Vector",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 117,
+    "pregunta": "¿Cuál de las siguientes colecciones mantiene pares clave-valor?",
+    "opcion_a": "HashMap",
+    "opcion_b": "ArrayList",
+    "opcion_c": "Stack",
+    "opcion_d": "Queue",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 118,
+    "pregunta": "¿Qué protocolo utiliza principalmente una API REST?",
+    "opcion_a": "FTP",
+    "opcion_b": "HTTP",
+    "opcion_c": "SMTP",
+    "opcion_d": "SSH",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 119,
+    "pregunta": "¿Cuál es el método HTTP utilizado para obtener información?",
+    "opcion_a": "POST",
+    "opcion_b": "GET",
+    "opcion_c": "DELETE",
+    "opcion_d": "PUT",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 120,
+    "pregunta": "¿Qué método HTTP se utiliza normalmente para crear un nuevo recurso?",
+    "opcion_a": "GET",
+    "opcion_b": "POST",
+    "opcion_c": "DELETE",
+    "opcion_d": "OPTIONS",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 121,
+    "pregunta": "¿Qué formato de intercambio de datos es el más utilizado en APIs REST?",
+    "opcion_a": "TXT",
+    "opcion_b": "XML únicamente",
+    "opcion_c": "JSON",
+    "opcion_d": "CSV",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 122,
+    "pregunta": "¿Qué código HTTP indica que una solicitud fue procesada correctamente?",
+    "opcion_a": "404",
+    "opcion_b": "500",
+    "opcion_c": "200",
+    "opcion_d": "401",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 123,
+    "pregunta": "¿Qué comando de Git permite crear una copia local de un repositorio remoto?",
+    "opcion_a": "git init",
+    "opcion_b": "git clone",
+    "opcion_c": "git pull",
+    "opcion_d": "git push",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 124,
+    "pregunta": "¿Qué comando de Git muestra el estado actual del repositorio?",
+    "opcion_a": "git log",
+    "opcion_b": "git status",
+    "opcion_c": "git diff",
+    "opcion_d": "git show",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 125,
+    "pregunta": "¿Qué comando permite enviar los cambios locales al repositorio remoto?",
+    "opcion_a": "git commit",
+    "opcion_b": "git push",
+    "opcion_c": "git fetch",
+    "opcion_d": "git merge",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 126,
+    "pregunta": "¿Cuál es la función principal de GitHub?",
+    "opcion_a": "Crear bases de datos",
+    "opcion_b": "Alojar repositorios y facilitar el trabajo colaborativo",
+    "opcion_c": "Diseñar interfaces gráficas",
+    "opcion_d": "Ejecutar aplicaciones móviles",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 127,
+    "pregunta": "¿Qué comando de Git descarga los cambios del repositorio remoto sin fusionarlos?",
+    "opcion_a": "git clone",
+    "opcion_b": "git fetch",
+    "opcion_c": "git push",
+    "opcion_d": "git commit",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 128,
+    "pregunta": "¿Qué es Docker?",
+    "opcion_a": "Un sistema operativo",
+    "opcion_b": "Una plataforma para crear y ejecutar contenedores",
+    "opcion_c": "Un gestor de bases de datos",
+    "opcion_d": "Un compilador",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 129,
+    "pregunta": "¿Cuál es la principal ventaja de utilizar contenedores Docker?",
+    "opcion_a": "Sustituyen al hardware físico",
+    "opcion_b": "Garantizan que una aplicación funcione igual en diferentes entornos",
+    "opcion_c": "Eliminan la necesidad de sistemas operativos",
+    "opcion_d": "Incrementan automáticamente la velocidad del procesador",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 130,
+    "pregunta": "¿Qué archivo se utiliza para definir la construcción de una imagen Docker?",
+    "opcion_a": "Docker.config",
+    "opcion_b": "Dockerfile",
+    "opcion_c": "docker.xml",
+    "opcion_d": "docker.json",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 131,
+    "pregunta": "¿Qué significa CI en DevOps?",
+    "opcion_a": "Continuous Integration",
+    "opcion_b": "Continuous Installation",
+    "opcion_c": "Code Inspection",
+    "opcion_d": "Central Integration",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 132,
+    "pregunta": "¿Cuál es el objetivo principal de DevOps?",
+    "opcion_a": "Separar completamente desarrollo y operaciones",
+    "opcion_b": "Integrar desarrollo y operaciones para automatizar el ciclo de vida del software",
+    "opcion_c": "Reemplazar las pruebas de software",
+    "opcion_d": "Eliminar el control de versiones",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 133,
+    "pregunta": "¿Qué tipo  de prueba verifica el funcionamiento de una unidad de código de forma aislada?",
+    "opcion_a": "Prueba de integración",
+    "opcion_b": "Prueba unitaria",
+    "opcion_c": "Prueba de aceptación",
+    "opcion_d": "Prueba funcional",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 134,
+    "pregunta": "¿Qué tipo de prueba verifica la interacción entre módulos?",
+    "opcion_a": "Prueba unitaria",
+    "opcion_b": "Prueba de integración",
+    "opcion_c": "Prueba de estrés",
+    "opcion_d": "Prueba alfa",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 135,
+    "pregunta": "¿Cuál es el propósito de las pruebas de aceptación?",
+    "opcion_a": "Validar que el sistema cumple las necesidades del usuario",
+    "opcion_b": "Medir el uso de memoria",
+    "opcion_c": "Analizar la velocidad de Internet",
+    "opcion_d": "Crear documentación",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 136,
+    "pregunta": "¿Qué prueba evalúa el comportamiento de una aplicación bajo una carga elevada?",
+    "opcion_a": "Prueba funcional",
+    "opcion_b": "Prueba de estrés",
+    "opcion_c": "Prueba unitaria",
+    "opcion_d": "Prueba de humo",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 137,
+    "pregunta": "¿Qué representa la confidencialidad en seguridad informática?",
+    "opcion_a": "Evitar modificaciones no autorizadas",
+    "opcion_b": "Garantizar que únicamente personas autorizadas accedan a la información",
+    "opcion_c": "Mantener copias de seguridad",
+    "opcion_d": "Mejorar el rendimiento de la red",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 138,
+    "pregunta": "¿Cuál de los siguientes algoritmos se utiliza para cifrado simétrico?",
+    "opcion_a": "AES",
+    "opcion_b": "RSA",
+    "opcion_c": "ECC",
+    "opcion_d": "DSA",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 139,
+    "pregunta": "¿Qué ataque consiste en engañar al usuario para obtener información confidencial?",
+    "opcion_a": "Spoofing",
+    "opcion_b": "Sniffing",
+    "opcion_c": "Phishing",
+    "opcion_d": "Overflow",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 140,
+    "pregunta": "¿Qué dispositivo de red se utiliza para interconectar diferentes redes?",
+    "opcion_a": "Hub",
+    "opcion_b": "Switch",
+    "opcion_c": "Router",
+    "opcion_d": "Access Point",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 141,
+    "pregunta": "¿Cuál es la función principal de un firewall?",
+    "opcion_a": "Aumentar la velocidad de Internet",
+    "opcion_b": "Filtrar el tráfico de red según reglas de seguridad",
+    "opcion_c": "Almacenar información",
+    "opcion_d": "Diseñar páginas web",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 142,
+    "pregunta": "¿Qué protocolo se utiliza para acceder de forma segura a un servidor remoto?",
+    "opcion_a": "FTP",
+    "opcion_b": "Telnet",
+    "opcion_c": "SSH",
+    "opcion_d": "HTTP",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 143,
+    "pregunta": "¿Qué patrón arquitectónico separa la aplicación en Modelo, Vista y Controlador?",
+    "opcion_a": "Singleton",
+    "opcion_b": "MVC",
+    "opcion_c": "Factory",
+    "opcion_d": "Observer",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 144,
+    "pregunta": "¿Cuál es el principal objetivo de la arquitectura en capas?",
+    "opcion_a": "Reducir el tamaño de la base de datos",
+    "opcion_b": "Separar responsabilidades para facilitar el mantenimiento",
+    "opcion_c": "Eliminar la interfaz gráfica",
+    "opcion_d": "Incrementar el uso de memoria",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 145,
+    "pregunta": "¿Qué documento describe las necesidades y funcionalidades que debe cumplir un sistema?",
+    "opcion_a": "Manual de usuario",
+    "opcion_b": "Documento de requisitos",
+    "opcion_c": "Diagrama de red",
+    "opcion_d": "Plan de mantenimiento",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 146,
+    "pregunta": "¿Qué tipo de requisito define el comportamiento esperado del sistema?",
+    "opcion_a": "Requisito funcional",
+    "opcion_b": "Requisito no funcional",
+    "opcion_c": "Requisito técnico",
+    "opcion_d": "Requisito legal",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 147,
+    "pregunta": "¿Cuál de los siguientes es un requisito no funcional?",
+    "opcion_a": "Registrar usuarios",
+    "opcion_b": "Generar reportes",
+    "opcion_c": "El sistema debe responder en menos de 2 segundos",
+    "opcion_d": "Eliminar registros",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 148,
+    "pregunta": "¿Qué diagrama UML representa la interacción temporal entre objetos?",
+    "opcion_a": "Casos de uso",
+    "opcion_b": "Clases",
+    "opcion_c": "Secuencia",
+    "opcion_d": "Componentes",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 149,
+    "pregunta": "¿Qué diagrama UML muestra la estructura de clases y sus relaciones?",
+    "opcion_a": "Actividades",
+    "opcion_b": "Estados",
+    "opcion_c": "Clases",
+    "opcion_d": "Despliegue",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 150,
+    "pregunta": "¿Cuál es el propósito principal de un caso de uso?",
+    "opcion_a": "Mostrar el diseño físico de la base de datos",
+    "opcion_b": "Describir cómo interactúan los actores con el sistema",
+    "opcion_c": "Crear interfaces gráficas",
+    "opcion_d": "Definir algoritmos",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 150,
+    "pregunta": "¿Qué actor inicia normalmente un caso de uso?",
+    "opcion_a": "El servidor",
+    "opcion_b": "El usuario o un sistema externo",
+    "opcion_c": "La base de datos",
+    "opcion_d": "El compilador",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 151,
+    "pregunta": "¿Qué metodología utiliza iteraciones cortas llamadas sprints?",
+    "opcion_a": "Cascada",
+    "opcion_b": "Scrum",
+    "opcion_c": "Modelo V",
+    "opcion_d": "Espiral",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 152,
+    "pregunta": "¿Cuál es la duración habitual de un Sprint en Scrum?",
+    "opcion_a": "Entre 1 y 4 semanas",
+    "opcion_b": "Seis meses",
+    "opcion_c": "Un año",
+    "opcion_d": "Dos días obligatoriamente",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 153,
+    "pregunta": "¿Quién es responsable de priorizar el Product Backlog?",
+    "opcion_a": "Scrum Master",
+    "opcion_b": "Product Owner",
+    "opcion_c": "Equipo de Desarrollo",
+    "opcion_d": "Cliente",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 154,
+    "pregunta": "¿Cuál es la función principal del Scrum Master?",
+    "opcion_a": "Programar el sistema",
+    "opcion_b": "Facilitar la aplicación de Scrum y eliminar impedimentos",
+    "opcion_c": "Diseñar la base de datos",
+    "opcion_d": "Aprobar el presupuesto",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 155,
+    "pregunta": "¿Qué contiene el Sprint Backlog?",
+    "opcion_a": "Todos los requisitos del proyecto",
+    "opcion_b": "Las tareas seleccionadas para el Sprint actual",
+    "opcion_c": "Los errores encontrados",
+    "opcion_d": "Los manuales del sistema",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 156,
+    "pregunta": "¿Qué herramienta permite documentar y consumir servicios REST de forma interactiva?",
+    "opcion_a": "Swagger (OpenAPI)",
+    "opcion_b": "Photoshop",
+    "opcion_c": "Packet Tracer",
+    "opcion_d": "VirtualBox",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 157,
+    "pregunta": "¿Qué código HTTP indica que un recurso no fue encontrado?",
+    "opcion_a": "200",
+    "opcion_b": "201",
+    "opcion_c": "404",
+    "opcion_d": "500",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 158,
+    "pregunta": "¿Qué código HTTP indica un error interno del servidor?",
+    "opcion_a": "301",
+    "opcion_b": "403",
+    "opcion_c": "404",
+    "opcion_d": "500",
+    "respuesta_correcta": "D"
+  },
+  {
+    "id": 159,
+    "pregunta": "¿Qué significa la sigla JSON?",
+    "opcion_a": "Java Source Object Notation",
+    "opcion_b": "JavaScript Object Notation",
+    "opcion_c": "Java Standard Object Name",
+    "opcion_d": "Java Serialized Object Network",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 160,
+    "pregunta": "¿Cuál es una ventaja del formato JSON frente a XML?",
+    "opcion_a": "Es más pesado",
+    "opcion_b": "Generalmente es más ligero y fácil de procesar",
+    "opcion_c": "Solo funciona en JavaScript",
+    "opcion_d": "No permite estructuras jerárquicas",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 161,
+    "pregunta": "¿Qué principio recomienda evitar la duplicación de código?",
+    "opcion_a": "KISS",
+    "opcion_b": "DRY",
+    "opcion_c": "YAGNI",
+    "opcion_d": "SOLID",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 162,
+    "pregunta": "¿Qué modelo de servicio en la nube proporciona aplicaciones listas para el usuario final?",
+    "opcion_a": "IaaS",
+    "opcion_b": "PaaS",
+    "opcion_c": "SaaS",
+    "opcion_d": "DaaS",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 162,
+    "pregunta": "¿Qué modelo de servicio en la nube proporciona aplicaciones listas para el usuario final?",
+    "opcion_a": "IaaS",
+    "opcion_b": "PaaS",
+    "opcion_c": "SaaS",
+    "opcion_d": "DaaS",
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 163,
+    "pregunta": "¿Cuál es la principal ventaja de la virtualización?",
+    "opcion_a": "Eliminar la necesidad de sistemas operativos",
+    "opcion_b": "Ejecutar múltiples sistemas operativos sobre un mismo hardware físico",
+    "opcion_c": "Aumentar la velocidad del procesador",
+    "opcion_d": "Sustituir las bases de datos",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 164,
+    "pregunta": "¿Qué herramienta es ampliamente utilizada para automatizar procesos de Integración Continua (CI)?",
+    "opcion_a": "Jenkins",
+    "opcion_b": "MySQL",
+    "opcion_c": "Android Studio",
+    "opcion_d": "PostgreSQL",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 165,
+    "pregunta": "¿Qué significa la sigla CI/CD?",
+    "opcion_a": "Continuous Integration / Continuous Delivery",
+    "opcion_b": "Computer Interface / Code Deployment",
+    "opcion_c": "Central Integration / Central Distribution",
+    "opcion_d": "Continuous Internet / Continuous Database",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 166,
+    "pregunta": "¿Cuál es el objetivo principal de la Integración Continua?",
+    "opcion_a": "Desarrollar únicamente aplicaciones móviles",
+    "opcion_b": "Integrar y validar cambios de código de manera frecuente",
+    "opcion_c": "Reemplazar las pruebas de software",
+    "opcion_d": "Eliminar el uso de repositorios",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 167,
+    "pregunta": "¿Qué disciplina busca detectar defectos antes de que el software llegue al usuario final?",
+    "opcion_a": "Minería de Datos",
+    "opcion_b": "Calidad de Software",
+    "opcion_c": "Computación Gráfica",
+    "opcion_d": "Inteligencia Artificial",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 168,
+    "pregunta": "¿Cuál es el estándar internacional relacionado con la calidad del producto software?",
+    "opcion_a": "ISO/IEC 25010",
+    "opcion_b": "IEEE 802.11",
+    "opcion_c": "ISO 14001",
+    "opcion_d": "ITIL",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 169,
+    "pregunta": "¿Cuál de las siguientes características pertenece al modelo ISO/IEC 25010?",
+    "opcion_a": "Usabilidad",
+    "opcion_b": "Velocidad del procesador",
+    "opcion_c": "Resolución de pantalla",
+    "opcion_d": "Frecuencia del CPU",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 170,
+    "pregunta": "¿Qué característica mide la capacidad de un software para proteger la información?",
+    "opcion_a": "Portabilidad",
+    "opcion_b": "Seguridad",
+    "opcion_c": "Compatibilidad",
+    "opcion_d": "Mantenibilidad",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 171,
+    "pregunta": "¿Qué tipo de mantenimiento corrige errores detectados después de la entrega del software?",
+    "opcion_a": "Preventivo",
+    "opcion_b": "Correctivo",
+    "opcion_c": "Perfectivo",
+    "opcion_d": "Adaptativo",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 172,
+    "pregunta": "¿Qué mantenimiento adapta un sistema a nuevos entornos tecnológicos o normativos?",
+    "opcion_a": "Correctivo",
+    "opcion_b": "Adaptativo",
+    "opcion_c": "Perfectivo",
+    "opcion_d": "Emergente",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 173,
+    "pregunta": "¿Qué mantenimiento mejora el rendimiento o incorpora nuevas funcionalidades?",
+    "opcion_a": "Correctivo",
+    "opcion_b": "Perfectivo",
+    "opcion_c": "Adaptativo",
+    "opcion_d": "Predictivo",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 174,
+    "pregunta": "¿Qué principio ético debe respetar un desarrollador al manejar datos personales?",
+    "opcion_a": "Compartir toda la información disponible",
+    "opcion_b": "Garantizar la privacidad y confidencialidad de los datos",
+    "opcion_c": "Publicar la información en redes sociales",
+    "opcion_d": "Almacenar contraseñas en texto plano",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 175,
+    "pregunta": "¿Qué técnica incrementa la seguridad almacenando contraseñas mediante funciones irreversibles?",
+    "opcion_a": "Compresión",
+    "opcion_b": "Hashing",
+    "opcion_c": "Serialización",
+    "opcion_d": "Fragmentación",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 176,
+    "pregunta": "¿Cuál es una buena práctica para proteger una aplicación web contra inyección SQL?",
+    "opcion_a": "Construir consultas concatenando cadenas",
+    "opcion_b": "Utilizar consultas parametrizadas (Prepared Statements)",
+    "opcion_c": "Desactivar el servidor de base de datos",
+    "opcion_d": "Almacenar todas las consultas en archivos de texto",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 177,
+    "pregunta": "¿Qué vulnerabilidad consiste en ejecutar código malicioso mediante entradas no validadas en una página web?",
+    "opcion_a": "Cross-Site Scripting (XSS)",
+    "opcion_b": "Fragmentación",
+    "opcion_c": "Overclocking",
+    "opcion_d": "Clustering",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 178,
+    "pregunta": "¿Qué técnica permite autenticar a un usuario mediante un segundo mecanismo además de la contraseña?",
+    "opcion_a": "Compresión de datos",
+    "opcion_b": "Autenticación Multifactor (MFA)",
+    "opcion_c": "Virtualización",
+    "opcion_d": "Balanceo de carga",
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 179,
+    "pregunta": "¿Qué herramienta permite administrar el ciclo de vida de un proyecto mediante tableros historias de usuario y seguimiento de tareas?",
+    "opcion_a": "Jira",
+    "opcion_b": "Paint",
+    "opcion_c": " Bloc de notas",
+    "opcion_d": "Calculadora",
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 180,
+    "pregunta": "Cuál es el objetivo principal de un examen complexivo en una carrera de Desarrollo de Software?",
+    "opcion_a": "Evaluar unicamentes conocimientos teoricos",
+    "opcion_b": "Integrar y evaluar las competencias adquiridas durante toda la formacion profesional",
+    "opcion_c": "Medir la velocidad de programacion",
+    "opcion_d": "Calificar unicamente el proyecto final",
+    "respuesta_correcta": "B"
+  }
+]

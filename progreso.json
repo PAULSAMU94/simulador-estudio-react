@@ -1,0 +1,902 @@
+{
+  "1": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "2": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "3": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "4": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "5": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "6": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "7": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "8": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "9": {
+    "veces_acertada": 0,
+    "veces_fallada": 1,
+    "aciertos_consecutivos": 0
+  },
+  "10": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "11": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "12": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "13": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "14": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "15": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "16": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "17": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "18": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "19": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "20": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "21": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "22": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "23": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "24": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "25": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "26": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "27": {
+    "veces_acertada": 0,
+    "veces_fallada": 1,
+    "aciertos_consecutivos": 0
+  },
+  "28": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "29": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "30": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "31": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "32": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "33": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "34": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "35": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "36": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "37": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "38": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "39": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "40": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "41": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "42": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "43": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "44": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "45": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "46": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "47": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "48": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "49": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "50": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "51": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "52": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "53": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "54": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "55": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "56": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "57": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "58": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "59": {
+    "veces_acertada": 0,
+    "veces_fallada": 1,
+    "aciertos_consecutivos": 0
+  },
+  "60": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "61": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "62": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "63": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "64": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "65": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "66": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "67": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "68": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "69": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "70": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "71": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "72": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "73": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "74": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "75": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "76": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "77": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "78": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "79": {
+    "veces_acertada": 1,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 1
+  },
+  "80": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "81": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "82": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "83": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "84": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "85": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "86": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "87": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "88": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "89": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "90": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "91": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "92": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "93": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "94": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "95": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "96": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "97": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "98": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "99": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "100": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "101": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "102": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "103": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "104": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "105": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "106": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "107": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "108": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "109": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "110": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "111": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "112": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "113": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "114": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "115": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "116": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "117": {
+    "veces_acertada": 1,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 1
+  },
+  "118": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "119": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "120": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "121": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "122": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "123": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "124": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "125": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "126": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "127": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "128": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "129": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "130": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "131": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "132": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "133": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "134": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "135": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "136": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "137": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "138": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "139": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "140": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "141": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "142": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "143": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "144": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "145": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "146": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "147": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "148": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "149": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "150": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "151": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "152": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "153": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "154": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "155": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "156": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "157": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "158": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "159": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "160": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "161": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "162": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "163": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "164": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "165": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "166": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "167": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "168": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "169": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "170": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "171": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "172": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "173": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "174": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "175": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "176": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "177": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "178": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "179": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  },
+  "180": {
+    "veces_acertada": 0,
+    "veces_fallada": 0,
+    "aciertos_consecutivos": 0
+  }
+}
